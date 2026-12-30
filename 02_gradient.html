@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>gradient</title>
+    <style>
+            .box {
+              width: 300px;
+              height: 300px;
+              border: 1px solid;
+              margin: 2rem auto;
+            }
+            .linear {
+              background: linear-gradient(#000 0%, #fff 50%, #000 100%);
+            }
+            .radial {
+              height: 200px;
+              background: radial-gradient(circle farthest-corner at 100px 100px, #fff 0% #000 100%);
+            }
+            .conic {
+              background: radial-gradient(circle farthest-corner at 100px 100px, #fff 0% #000 100%);
+            }
+            .diamond{
+              conic-gradient(from 180deg at 50% 50%, #fff 0%, #000 100%);
+            }
+      .diamond {
+            background:
+            linear-gradient(to bottom right, #FFF 0%, #F00 25%, #000 50%) bottom right / 50% 50% no-repeat,
+            linear-gradient(to bottom left, #FFF 0%, #F00 25%, #000 50%) bottom left / 50% 50% no-repeat,
+            linear-gradient(to top left, #FFF 0%, #F00 25%, #000 50%) top left / 50% 50% no-repeat,
+            linear-gradient(to top right, #FFF 0%, #F00 25%, #000 50%) top right / 50% 50% no-repeat;
+
+            }
+    </style>
+  </head>
+
+  <body>
+    <h1>Gradient</h1>
+    <div class="box linear">linear gradient</div>
+    <div class="box radial">Radial gradient</div>
+    <div class="box conic">Radial gradient</div>
+    <div class="box diamond">Radial gradient</div>
+  </body>
+</html>

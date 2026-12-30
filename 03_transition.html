@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>transition</title>
+    <style>
+      div img {
+        width: 200px;
+        transition-property: width, opacity;
+        transition-duration: 0.2s, 2s;
+        transition-delay: 0s;
+        transition-timing-function: cubic-bezier(0.67, 0, 11, 0, 28, 1.44);
+      }
+
+      div img:hover img {
+        width: 400px;
+        opacity: 1;
+        transition:
+          widtd 0,
+          2s 0s cubic-bezier(0.67, 0, 11, 0, 28, 1.44);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div>
+      <img src="imgs/sample1.jpg" alt="" />
+    </div>
+  </body>
+</html>
